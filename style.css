@@ -25,8 +25,10 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: auto;
     position: relative;
+    padding: 20px 0;
 }
 
 h1, h2, h3 {
@@ -35,7 +37,7 @@ h1, h2, h3 {
 
 /* Animated Background Blobs */
 .animated-background {
-    position: absolute;
+    position: fixed;
     width: 100vw;
     height: 100vh;
     overflow: hidden;
@@ -452,16 +454,69 @@ button {
 
 /* Responsive */
 @media (max-width: 600px) {
+    .container {
+        width: 95%;
+        padding: 15px 0;
+    }
     .glassmorphism {
-        padding: 30px 20px;
+        padding: 25px 20px;
+        border-radius: 20px;
     }
     .gradient-text {
-        font-size: 2rem;
+        font-size: 1.8rem;
+    }
+    .subtitle {
+        font-size: 0.95rem;
+        margin-bottom: 25px;
+    }
+    .stats-overview {
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+    .stat-box {
+        padding: 10px 15px;
+    }
+    .stat-value {
+        font-size: 1.5rem;
     }
     .question-text {
         font-size: 1.2rem;
+        margin-bottom: 20px;
+    }
+    .option-btn {
+        padding: 12px 15px;
+        font-size: 0.95rem;
+        gap: 12px;
+    }
+    .option-letter {
+        width: 25px;
+        height: 25px;
+        font-size: 0.9rem;
     }
     .quiz-footer {
         flex-direction: column-reverse;
+        gap: 12px;
+    }
+    .btn-primary, .btn-secondary {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        padding: 14px 20px;
+    }
+    .quiz-meta {
+        font-size: 0.9rem;
+    }
+    .results-stats {
+        gap: 25px;
+    }
+    .circular-chart {
+        max-width: 150px;
+        max-height: 150px;
+    }
+    .r-val {
+        font-size: 1.5rem;
+    }
+    .final-message {
+        font-size: 1.1rem;
     }
 }
